@@ -1,10 +1,11 @@
 # AI News · 8 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **43** digests · **222** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **44** digests · **230** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 17:22 | 8 | [2026-12-08_1722.md](2026-12-08_1722.md) | LeapXpert Announces Governed AI Agents for Client Messaging |
 | 17:00 | 6 | [2026-12-08_1700.md](2026-12-08_1700.md) | Nvidia keeps finding out about chip diversion from journalists |
 | 16:40 | 5 | [2026-12-08_1640.md](2026-12-08_1640.md) | Obin Raises $28M Series A to Scale Governed AI Agents in Finance |
 | 16:23 | 3 | [2026-12-08_1623.md](2026-12-08_1623.md) | AI helps cyborg cockroaches navigate without camera tracking |
