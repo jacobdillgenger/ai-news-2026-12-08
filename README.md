@@ -1,10 +1,11 @@
 # AI News · 8 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **14** digests · **27** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **15** digests · **29** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 06:44 | 2 | [2026-12-08_0644.md](2026-12-08_0644.md) | « On a le devoir de réfléchir aux risques de l’IA » : les jeunes ingénieurs en intelligen… |
 | 06:22 | 3 | [2026-12-08_0622.md](2026-12-08_0622.md) | Dienstag: Fusion von SpaceX und Tesla vom Tisch, Datendiebstahl bei DoorDash |
 | 06:01 | 3 | [2026-12-08_0601.md](2026-12-08_0601.md) | Новейшая One UI 9.5 для Samsung Galaxy S25 уже появилась на серверах Samsung |
 | 05:44 | 1 | [2026-12-08_0544.md](2026-12-08_0544.md) | Tahaluf to Deploy Context Labs AI Distillery for UAE Customers |
