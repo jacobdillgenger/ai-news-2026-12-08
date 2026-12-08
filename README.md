@@ -1,10 +1,11 @@
 # AI News · 8 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **53** digests · **329** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **54** digests · **337** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:04 | 8 | [2026-12-08_2104.md](2026-12-08_2104.md) | Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Ma… |
 | 20:48 | 11 | [2026-12-08_2048.md](2026-12-08_2048.md) | Data centers can produce pollution that is detectable from space, MIT study finds |
 | 20:25 | 8 | [2026-12-08_2025.md](2026-12-08_2025.md) | Data centers can produce pollution that is detectable from space, MIT study finds |
 | 20:06 | 10 | [2026-12-08_2006.md](2026-12-08_2006.md) | World Labs Details Atlas Architecture and Plans Open Model Release |
