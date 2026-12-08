@@ -1,10 +1,11 @@
 # AI News · 8 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **58** digests · **364** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **59** digests · **368** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 22:53 | 4 | [2026-12-08_2253.md](2026-12-08_2253.md) | Denver Broncos show customer service AI should resolve problems, not deflect them more ef… |
 | 22:35 | 4 | [2026-12-08_2235.md](2026-12-08_2235.md) | Anthropic blocks Claude from cybersecurity research that could crack encryption |
 | 22:16 | 8 | [2026-12-08_2216.md](2026-12-08_2216.md) | Google научила ИИ редактировать картинки почти как Photoshop — представлена Nano Banana 3 |
 | 21:54 | 5 | [2026-12-08_2154.md](2026-12-08_2154.md) | When both sides have AI: the new equilibrium of financial crime and prevention |
