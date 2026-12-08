@@ -1,10 +1,11 @@
 # AI News · 8 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **16** digests · **38** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **17** digests · **39** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:31 | 1 | [2026-12-08_0731.md](2026-12-08_0731.md) | Anzeige: KI-Souveränität bei Modellwahl und Betrieb |
 | 07:08 | 9 | [2026-12-08_0708.md](2026-12-08_0708.md) | « Une coupure temporaire d’Internet pourrait devoir être envisagée si trop de systèmes es… |
 | 06:44 | 2 | [2026-12-08_0644.md](2026-12-08_0644.md) | « On a le devoir de réfléchir aux risques de l’IA » : les jeunes ingénieurs en intelligen… |
 | 06:22 | 3 | [2026-12-08_0622.md](2026-12-08_0622.md) | Dienstag: Fusion von SpaceX und Tesla vom Tisch, Datendiebstahl bei DoorDash |
