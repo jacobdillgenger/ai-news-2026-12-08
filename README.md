@@ -1,10 +1,11 @@
 # AI News · 8 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **4** digests · **8** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **5** digests · **12** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 01:40 | 4 | [2026-12-08_0140.md](2026-12-08_0140.md) | Anthropic reveals a closely guarded metric in the push to slow down AI |
 | 01:10 | 2 | [2026-12-08_0110.md](2026-12-08_0110.md) | Saviynt Launches AI Agent Identity Provider with Delegation Controls |
 | 00:54 | 2 | [2026-12-08_0054.md](2026-12-08_0054.md) | Instinct Adds DoorDash Ordering to Its Personal AI Agent |
 | 00:37 | 3 | [2026-12-08_0037.md](2026-12-08_0037.md) | Instinct and DoorDash team up for agent-led deliveries |
