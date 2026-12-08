@@ -1,10 +1,11 @@
 # AI News · 8 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **21** digests · **52** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **22** digests · **57** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 09:13 | 5 | [2026-12-08_0913.md](2026-12-08_0913.md) | From Radar Eyes to Orbital AI, Indian Space Startups That Reached Orbit in 2026 |
 | 08:50 | 4 | [2026-12-08_0850.md](2026-12-08_0850.md) | The New York Times sues Musk’s SpaceXSI over Grok’s AI training |
 | 08:31 | 5 | [2026-12-08_0831.md](2026-12-08_0831.md) | Emergent Launches AI Agents to Help SMBs Create Videos and Manage Social Media |
 | 08:05 | 3 | [2026-12-08_0805.md](2026-12-08_0805.md) | ‘British FBI’ may fall outside freedom of information laws, rights groups warn |
