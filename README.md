@@ -1,10 +1,11 @@
 # AI News · 8 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **32** digests · **133** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **33** digests · **147** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 13:39 | 14 | [2026-12-08_1339.md](2026-12-08_1339.md) | Infosys Partners With Belgium's TITAN Group on AI Transformation |
 | 13:10 | 9 | [2026-12-08_1310.md](2026-12-08_1310.md) | AI systems raise more money and collect more signatures than seasoned pros |
 | 12:49 | 5 | [2026-12-08_1249.md](2026-12-08_1249.md) | US state officials ask Nasdaq to delay Anthropic’s index entry |
 | 12:29 | 7 | [2026-12-08_1229.md](2026-12-08_1229.md) | Дефекты кристалла впервые заперли электронные волны внутри металла |
