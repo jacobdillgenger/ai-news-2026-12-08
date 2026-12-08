@@ -1,10 +1,11 @@
 # AI News · 8 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **34** digests · **154** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **35** digests · **162** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 14:26 | 8 | [2026-12-08_1426.md](2026-12-08_1426.md) | MDA Space Redirects Canadarm3 Work to Lunar Surface Robotic Arms |
 | 14:07 | 7 | [2026-12-08_1407.md](2026-12-08_1407.md) | «В авангарде слишком дорого»: Microsoft сознательно отстала от OpenAI и Anthropic на неск… |
 | 13:39 | 14 | [2026-12-08_1339.md](2026-12-08_1339.md) | Infosys Partners With Belgium's TITAN Group on AI Transformation |
 | 13:10 | 9 | [2026-12-08_1310.md](2026-12-08_1310.md) | AI systems raise more money and collect more signatures than seasoned pros |
