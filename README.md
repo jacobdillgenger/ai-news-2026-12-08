@@ -1,10 +1,11 @@
 # AI News · 8 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **29** digests · **112** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **30** digests · **119** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 12:29 | 7 | [2026-12-08_1229.md](2026-12-08_1229.md) | Дефекты кристалла впервые заперли электронные волны внутри металла |
 | 12:00 | 9 | [2026-12-08_1200.md](2026-12-08_1200.md) | Digital Twins vs. Digital Employees: Who Really Has Access to Your Systems? |
 | 11:38 | 7 | [2026-12-08_1138.md](2026-12-08_1138.md) | Dell Technologies Opens Registrations for Agentic AI Buildathon |
 | 11:12 | 14 | [2026-12-08_1112.md](2026-12-08_1112.md) | Раздача без тормозов: «Билайн» перестал замедлять интернет после вмешательства ФАС |
