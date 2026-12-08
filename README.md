@@ -1,10 +1,11 @@
 # AI News · 8 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **47** digests · **272** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **48** digests · **281** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 18:54 | 9 | [2026-12-08_1854.md](2026-12-08_1854.md) | Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users |
 | 18:25 | 15 | [2026-12-08_1825.md](2026-12-08_1825.md) | Google Launches Nano Banana 3 With Layered Image Editing |
 | 18:09 | 15 | [2026-12-08_1809.md](2026-12-08_1809.md) | US charges three men with diverting Nvidia GPUs to sell to Megaspeed |
 | 17:41 | 12 | [2026-12-08_1741.md](2026-12-08_1741.md) | NVIDIA Rolls Out Perplexity Computer to Employees Worldwide |
