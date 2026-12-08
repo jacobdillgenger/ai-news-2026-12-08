@@ -1,10 +1,11 @@
 # AI News · 8 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **30** digests · **119** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **31** digests · **124** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 12:49 | 5 | [2026-12-08_1249.md](2026-12-08_1249.md) | US state officials ask Nasdaq to delay Anthropic’s index entry |
 | 12:29 | 7 | [2026-12-08_1229.md](2026-12-08_1229.md) | Дефекты кристалла впервые заперли электронные волны внутри металла |
 | 12:00 | 9 | [2026-12-08_1200.md](2026-12-08_1200.md) | Digital Twins vs. Digital Employees: Who Really Has Access to Your Systems? |
 | 11:38 | 7 | [2026-12-08_1138.md](2026-12-08_1138.md) | Dell Technologies Opens Registrations for Agentic AI Buildathon |
