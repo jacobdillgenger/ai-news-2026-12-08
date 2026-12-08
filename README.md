@@ -1,10 +1,11 @@
 # AI News · 8 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **38** digests · **197** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **39** digests · **203** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 15:48 | 6 | [2026-12-08_1548.md](2026-12-08_1548.md) | How to train your robot |
 | 15:29 | 5 | [2026-12-08_1529.md](2026-12-08_1529.md) | Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ |
 | 15:06 | 15 | [2026-12-08_1506.md](2026-12-08_1506.md) | Viral AI Agents Obsessed With Explaining How Bad They Are at Making Money |
 | 14:46 | 15 | [2026-12-08_1446.md](2026-12-08_1446.md) | Beacon Photonics Raises $20M Seed to Commercialize Chip-Scale Lasers |
