@@ -1,10 +1,11 @@
 # AI News · 8 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **8** digests · **15** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **9** digests · **16** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 03:23 | 1 | [2026-12-08_0323.md](2026-12-08_0323.md) | Tuya Smart Links Home Energy Assets to French Flexibility Platform |
 | 02:56 | 1 | [2026-12-08_0256.md](2026-12-08_0256.md) | Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium |
 | 02:30 | 1 | [2026-12-08_0230.md](2026-12-08_0230.md) | XCITY Plans 20GW Argentine AI Buildout Using Solar and Gas |
 | 02:02 | 1 | [2026-12-08_0202.md](2026-12-08_0202.md) | Intelligence artificielle : des élus californiens proposent des lois pour freiner l’auto-… |
