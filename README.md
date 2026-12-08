@@ -1,10 +1,11 @@
 # AI News · 8 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **26** digests · **82** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **27** digests · **96** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 11:12 | 14 | [2026-12-08_1112.md](2026-12-08_1112.md) | Раздача без тормозов: «Билайн» перестал замедлять интернет после вмешательства ФАС |
 | 10:42 | 4 | [2026-12-08_1042.md](2026-12-08_1042.md) | AIM Research Publishes the Indic Token Tax, a Benchmark of What Indian Languages Cost on… |
 | 10:25 | 9 | [2026-12-08_1025.md](2026-12-08_1025.md) | KI-Systeme sammeln mehr Spenden und Unterschriften als erfahrene Profis |
 | 09:57 | 6 | [2026-12-08_0957.md](2026-12-08_0957.md) | Xiaomi, Samsung и Honor: названы самые популярные смартфоны для российских сетей 5G |
