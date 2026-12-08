@@ -1,10 +1,11 @@
 # AI News · 8 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **23** digests · **63** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **24** digests · **69** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 09:57 | 6 | [2026-12-08_0957.md](2026-12-08_0957.md) | Xiaomi, Samsung и Honor: названы самые популярные смартфоны для российских сетей 5G |
 | 09:32 | 6 | [2026-12-08_0932.md](2026-12-08_0932.md) | Eine Million Satelliten im Orbit: Forscher warnen vor Folgen für Nachthimmel und Gesundhe… |
 | 09:13 | 5 | [2026-12-08_0913.md](2026-12-08_0913.md) | From Radar Eyes to Orbital AI, Indian Space Startups That Reached Orbit in 2026 |
 | 08:50 | 4 | [2026-12-08_0850.md](2026-12-08_0850.md) | The New York Times sues Musk’s SpaceXSI over Grok’s AI training |
