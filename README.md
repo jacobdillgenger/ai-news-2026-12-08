@@ -1,10 +1,11 @@
 # AI News · 8 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **10** digests · **18** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **11** digests · **20** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 05:11 | 2 | [2026-12-08_0511.md](2026-12-08_0511.md) | Cognichip Brings AI Chip Design to Japan Through Macnica |
 | 04:31 | 2 | [2026-12-08_0431.md](2026-12-08_0431.md) | SiMa.ai Expands India Hiring to Slash Physical AI Development From Months to a Day |
 | 03:23 | 1 | [2026-12-08_0323.md](2026-12-08_0323.md) | Tuya Smart Links Home Energy Assets to French Flexibility Platform |
 | 02:56 | 1 | [2026-12-08_0256.md](2026-12-08_0256.md) | Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium |
