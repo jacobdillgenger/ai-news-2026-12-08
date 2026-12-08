@@ -1,10 +1,11 @@
 # AI News · 8 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **6** digests · **13** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **7** digests · **14** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 02:30 | 1 | [2026-12-08_0230.md](2026-12-08_0230.md) | XCITY Plans 20GW Argentine AI Buildout Using Solar and Gas |
 | 02:02 | 1 | [2026-12-08_0202.md](2026-12-08_0202.md) | Intelligence artificielle : des élus californiens proposent des lois pour freiner l’auto-… |
 | 01:40 | 4 | [2026-12-08_0140.md](2026-12-08_0140.md) | Anthropic reveals a closely guarded metric in the push to slow down AI |
 | 01:10 | 2 | [2026-12-08_0110.md](2026-12-08_0110.md) | Saviynt Launches AI Agent Identity Provider with Delegation Controls |
