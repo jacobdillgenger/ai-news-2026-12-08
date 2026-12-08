@@ -1,10 +1,11 @@
 # AI News · 8 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **50** digests · **300** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **51** digests · **310** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 20:06 | 10 | [2026-12-08_2006.md](2026-12-08_2006.md) | World Labs Details Atlas Architecture and Plans Open Model Release |
 | 19:42 | 10 | [2026-12-08_1942.md](2026-12-08_1942.md) | Google bringt Nano Banana 3: Vom Bildmodell zum KI-Photoshop-Ersatz |
 | 19:15 | 9 | [2026-12-08_1915.md](2026-12-08_1915.md) | The art of being wrong but not forgotten |
 | 18:54 | 9 | [2026-12-08_1854.md](2026-12-08_1854.md) | Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users |
