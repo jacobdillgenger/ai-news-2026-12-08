@@ -1,10 +1,11 @@
 # AI News · 8 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **55** digests · **347** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **56** digests · **352** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:54 | 5 | [2026-12-08_2154.md](2026-12-08_2154.md) | When both sides have AI: the new equilibrium of financial crime and prevention |
 | 21:29 | 10 | [2026-12-08_2129.md](2026-12-08_2129.md) | Исторический рубеж для кибербезопасности: Anthropic запретила применять Claude для взлома… |
 | 21:04 | 8 | [2026-12-08_2104.md](2026-12-08_2104.md) | Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Ma… |
 | 20:48 | 11 | [2026-12-08_2048.md](2026-12-08_2048.md) | Data centers can produce pollution that is detectable from space, MIT study finds |
