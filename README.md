@@ -1,10 +1,11 @@
 # AI News · 8 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **12** digests · **21** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **13** digests · **24** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 06:01 | 3 | [2026-12-08_0601.md](2026-12-08_0601.md) | Новейшая One UI 9.5 для Samsung Galaxy S25 уже появилась на серверах Samsung |
 | 05:44 | 1 | [2026-12-08_0544.md](2026-12-08_0544.md) | Tahaluf to Deploy Context Labs AI Distillery for UAE Customers |
 | 05:11 | 2 | [2026-12-08_0511.md](2026-12-08_0511.md) | Cognichip Brings AI Chip Design to Japan Through Macnica |
 | 04:31 | 2 | [2026-12-08_0431.md](2026-12-08_0431.md) | SiMa.ai Expands India Hiring to Slash Physical AI Development From Months to a Day |
